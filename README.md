@@ -1,7 +1,7 @@
 # sujalgoel/homebrew-tap
 
 ```sh
-brew install sujalgoel/tap/gmail-cli
+brew install sujalgoel/tap/unsent
 ```
 
-- **gmail-cli**: read, search, organize and draft Gmail across all your accounts from one command. It never sends. [github.com/sujalgoel/gmail-cli](https://github.com/sujalgoel/gmail-cli)
+- **Unsent** (formerly gmail-cli): give your AI agent your Gmail and keep the Send button. It reads, searches, organizes and drafts across all your accounts, and has no send command. Installs the `gmail` command. [github.com/sujalgoel/Unsent](https://github.com/sujalgoel/Unsent)

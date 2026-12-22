@@ -1,12 +1,13 @@
-# Homebrew formula for gmail-cli, built from the npm package.
-# Lives in the tap repo sujalgoel/homebrew-tap as Formula/gmail-cli.rb:
-#   brew install sujalgoel/tap/gmail-cli
+# Homebrew formula for Unsent, built from the npm package. It installs the
+# gmail command.
+# Lives in the tap repo sujalgoel/homebrew-tap as Formula/unsent.rb:
+#   brew install sujalgoel/tap/unsent
 # For a new release, update url and sha256 (scripts/homebrew-bump.ts prints both).
-class GmailCli < Formula
+class Unsent < Formula
   desc "Read, search, organize and draft Gmail across accounts (no send command)"
-  homepage "https://github.com/sujalgoel/gmail-cli"
-  url "https://registry.npmjs.org/@sujalgoel/gmail-cli/-/gmail-cli-1.2.1.tgz"
-  sha256 "0cf42cf6ba080aeaef1ae295a51d2a9a8a261421cdb0a66f85f64a070842740c"
+  homepage "https://unsent.js.org"
+  url "https://registry.npmjs.org/unsent/-/unsent-1.3.0.tgz"
+  sha256 "21a206986b9d62e06926470010bb32b178bd568294185473fee207ce291f92c5"
   license "MIT"
 
   depends_on "node"
